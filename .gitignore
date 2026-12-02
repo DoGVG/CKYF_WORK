@@ -1,2 +1,29 @@
-/hw*/
-/_old_*/
+# ---- 编译产物 ----
+build/
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.map
+*.lnp
+*.dep
+*.lst
+*.htm
+*.iex
+*.sct
+*.build_log.htm
+DebugConfig/
+RTE/
+
+# ---- Keil / IDE 本机配置 ----
+*.uvguix.*
+*.uvoptx
+*.scvd
+.vscode/
+
+# ---- CubeMX 本机缓存 ----
+.mxproject
+
+# ---- 演示视频（体积太大，不进仓库）----
+*.mp4
