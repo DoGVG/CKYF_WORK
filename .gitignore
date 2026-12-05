@@ -1,4 +1,4 @@
-# ---- 编译产物 ----
+# ----编译产物----
 build/
 *.o
 *.d
@@ -16,14 +16,12 @@ build/
 DebugConfig/
 RTE/
 
-# ---- Keil / IDE 本机配置 ----
+# ---- Keil----
 *.uvguix.*
 *.uvoptx
 *.scvd
 .vscode/
 
-# ---- CubeMX 本机缓存 ----
+# ---- CubeMX ----
 .mxproject
 
-# ---- 演示视频（体积太大，不进仓库）----
-*.mp4
